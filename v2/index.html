@@ -401,6 +401,10 @@ a.browser.site .open{position:absolute;bottom:12px;left:12px;padding:8px 14px;bo
 .pmedia .sld{width:100%}
 .post-sld .sld{max-width:420px;margin:0 auto}
 .vtile.wide{aspect-ratio:16/9;width:100%}
+.mgrid{display:grid;grid-template-columns:minmax(0,3.16fr) minmax(0,1fr);gap:clamp(10px,1.6vw,18px);align-items:start}
+.proj.full>.cap{font-size:13px;color:var(--silver);text-align:center;margin:0}.mgrid figure{margin:0;display:flex;flex-direction:column;gap:8px}.mgrid figcaption{font-size:13px;color:var(--silver);text-align:center}
+.vtile.tall{aspect-ratio:9/16;width:100%}
+@media(max-width:640px){.mgrid{grid-template-columns:1fr}.mgrid .vtile.tall{width:min(240px,70%);margin:0 auto}}
 .pkg-vid{display:flex;flex-direction:column;gap:8px;align-items:center;margin-top:8px}.pkg-vid .vtile{width:min(200px,50%)}
 .sld[data-g="car"]{aspect-ratio:2160/900}
 .sld[data-g="pkg"]{aspect-ratio:16/9}
@@ -474,12 +478,26 @@ a.browser.site .open{position:absolute;bottom:12px;left:12px;padding:8px 14px;bo
 
 <div class="proj reveal">
 <div class="pinfo">
+<p class="pk">Social Media Design</p>
+<h3>تصميم بوستات</h3>
+<p class="brief">بوستات توعوية بالعربية والإنجليزية بهوية بصرية موحّدة، وتصاميم لصفحات الباقات.</p>
+<div class="facts">
+<div><b>الهدف</b><span>إيصال المعلومة بوضوح وبشكل يلفت الانتباه.</span></div>
+<div><b>المخرجات</b><span>بوستات لمنصات التواصل، وتصاميم صفحات الباقات.</span></div>
+</div>
+</div>
+<div class="pmedia">
+<div class="sld" data-g="posts" aria-roledescription="carousel" aria-label="تصميم بوستات"><div class="sld-t"><button type="button" class="sld-i" aria-label="تصميم 1"><img src="../media/rajhi/p-nusuk-ar.webp" alt="منشور طريقك إلى مكة يبدأ من نسك حج" loading="lazy"></button><button type="button" class="sld-i" aria-label="تصميم 2"><img src="../media/rajhi/p-sai-ar.webp" alt="منشور سلسلة مناسك الحج: السعي" loading="lazy"></button><button type="button" class="sld-i" aria-label="تصميم 3"><img src="../media/rajhi/p-ihram-en.webp" alt="منشور سلسلة مناسك الحج: الإحرام" loading="lazy"></button><button type="button" class="sld-i" aria-label="تصميم 4"><img src="../media/rajhi/p-nusuk-en.webp" alt="منشور Your Way to Makkah" loading="lazy"></button><button type="button" class="sld-i" aria-label="تصميم 5"><img src="../media/rajhi/pkg-a.webp" alt="تصميم صفحة باقة حج" loading="lazy"></button><button type="button" class="sld-i" aria-label="تصميم 6"><img src="../media/rajhi/pkg-b.webp" alt="تصميم صفحة باقة حج" loading="lazy"></button></div><button type="button" class="sld-b prev" aria-label="السابق">›</button><button type="button" class="sld-b next" aria-label="التالي">‹</button><div class="sld-d" aria-hidden="true"></div></div>
+</div>
+</div>
+
+<div class="proj flip reveal">
+<div class="pinfo">
 <p class="pk">Marketing Designs</p>
 <h3>تصميم الأفكار التسويقية</h3>
 <p class="brief">تصاميم تسويقية تحوّل رسالة المنتج إلى فكرة بصرية تلفت الانتباه.</p>
 <div class="facts">
 <div><b>الهدف</b><span>إيصال قيمة المنتج بفكرة بصرية مختصرة ولافتة.</span></div>
-<div><b>دوري</b><span>صاحبة الفكرة، والتصميم والتنفيذ.</span></div>
 <div><b>المخرجات</b><span>تصاميم منشورات تسويقية.</span></div>
 </div>
 </div>
@@ -492,64 +510,30 @@ a.browser.site .open{position:absolute;bottom:12px;left:12px;padding:8px 14px;bo
 </div>
 </div>
 
-<div class="proj flip reveal">
+<div class="proj full reveal">
 <div class="pinfo">
-<p class="pk">Social Media Posts</p>
-<h3>منشورات الراجحي</h3>
-<p class="brief">مختارات من المنشورات التي صممتها لمحتوى الحج المباشر في الراجحي، بالعربية والإنجليزية.</p>
+<p class="pk">Motion Graphics</p>
+<h3>موشن جرافيك</h3>
+<p class="brief">فيديوهات موشن، منها ثلاثي الأبعاد، تشرح للحاج الخدمة خطوة بخطوة بطريقة بسيطة وجذابة.</p>
 <div class="facts">
-<div><b>الهدف</b><span>محتوى توعوي واضح بهوية بصرية موحّدة.</span></div>
-<div><b>دوري</b><span>التصميم والتنفيذ.</span></div>
-<div><b>المخرجات</b><span>منشورات وكاروسيل بالعربية والإنجليزية.</span></div>
+<div><b>الهدف</b><span>تبسيط المعلومة وتحويلها إلى قصة بصرية سهلة الفهم.</span></div>
+<div><b>المخرجات</b><span>فيديو موشن ثلاثي الأبعاد لخطوات التسجيل في نسك، وفيديو موشن طولي لفئات باقات الحج.</span></div>
 </div>
 </div>
-<div class="pmedia">
-<div class="post-sld"><div class="sld" data-g="posts" aria-roledescription="carousel" aria-label="منشورات الراجحي"><div class="sld-t"><button type="button" class="sld-i" aria-label="منشور"><img src="../media/rajhi/p-nusuk-ar.webp" alt="منشور طريقك إلى مكة يبدأ من نسك حج" loading="lazy"></button><button type="button" class="sld-i" aria-label="منشور"><img src="../media/rajhi/p-sai-ar.webp" alt="منشور سلسلة مناسك الحج: السعي" loading="lazy"></button><button type="button" class="sld-i" aria-label="منشور"><img src="../media/rajhi/p-ihram-en.webp" alt="منشور سلسلة مناسك الحج: الإحرام" loading="lazy"></button><button type="button" class="sld-i" aria-label="منشور"><img src="../media/rajhi/p-nusuk-en.webp" alt="منشور Your Way to Makkah" loading="lazy"></button><button type="button" class="sld-i" aria-label="صورة 1"><img src="../media/rajhi/p39.webp" alt="منشور أركان الإسلام" loading="lazy"></button><button type="button" class="sld-i" aria-label="صورة 2"><img src="../media/rajhi/p06.webp" alt="منشور أيام المشاعر المقدسة" loading="lazy"></button><button type="button" class="sld-i" aria-label="صورة 3"><img src="../media/rajhi/p41.webp" alt="منشور تجهيز حقيبة الحاج" loading="lazy"></button><button type="button" class="sld-i" aria-label="صورة 4"><img src="../media/rajhi/p05.webp" alt="منشور رحلة الحاج" loading="lazy"></button><button type="button" class="sld-i" aria-label="صورة 5"><img src="../media/rajhi/p40.webp" alt="منشور منصة نسك حج" loading="lazy"></button><button type="button" class="sld-i" aria-label="صورة 6"><img src="../media/rajhi/p10.webp" alt="منشور نصائح قبل الرحلة" loading="lazy"></button><button type="button" class="sld-i" aria-label="صورة 7"><img src="../media/rajhi/p13.webp" alt="منشور العد التنازلي ليوم عرفة" loading="lazy"></button><button type="button" class="sld-i" aria-label="صورة 8"><img src="../media/rajhi/p16.webp" alt="منشور قائمة حقيبة الحاج" loading="lazy"></button></div><button type="button" class="sld-b prev" aria-label="السابق">›</button><button type="button" class="sld-b next" aria-label="التالي">‹</button><div class="sld-d" aria-hidden="true"></div></div></div><p class="cap">منشورات</p><div class="sld" data-g="car" aria-roledescription="carousel" aria-label="كاروسيل متصل"><div class="sld-t"><button type="button" class="sld-i" aria-label="صورة 1"><img src="../media/rajhi/p38.webp" alt="كاروسيل المشاعر المقدسة" loading="lazy"></button><button type="button" class="sld-i" aria-label="صورة 2"><img src="../media/rajhi/p42.webp" alt="كاروسيل خطوات حجز الباقة" loading="lazy"></button><button type="button" class="sld-i" aria-label="صورة 3"><img src="../media/rajhi/p37.webp" alt="كاروسيل رحلة العناية بالحاج" loading="lazy"></button></div><button type="button" class="sld-b prev" aria-label="السابق">›</button><button type="button" class="sld-b next" aria-label="التالي">‹</button><div class="sld-d" aria-hidden="true"></div></div><p class="cap">كاروسيل متصل: صورة واحدة تمتد بين الشرائح</p>
+<div class="mgrid">
+<figure><button class="vtile wide" type="button" data-v="../media/rajhi/nusuk-reg.mp4" aria-label="تشغيل فيديو التسجيل في نسك بالصوت"><video src="../media/rajhi/nusuk-reg.mp4" poster="../media/rajhi/nusuk-reg.jpg" muted loop playsinline preload="none"></video><span class="pl" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4l13 8-13 8z"/></svg></span></button><figcaption>3D · خطوات التسجيل في نسك</figcaption></figure>
+<figure><button class="vtile tall" type="button" data-v="../media/rajhi/pkg-motion.mp4" aria-label="تشغيل فيديو فئات الباقات بالصوت"><video src="../media/rajhi/pkg-motion.mp4" poster="../media/rajhi/pkg-motion.jpg" muted loop playsinline preload="none"></video><span class="pl" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4l13 8-13 8z"/></svg></span></button><figcaption>فئات باقات الحج</figcaption></figure>
 </div>
-</div>
-
-<div class="proj reveal">
-<div class="pinfo">
-<p class="pk">Package Design &amp; Motion</p>
-<h3>باقات الراجحي</h3>
-<p class="brief">عروض باقات الحج بثلاث فئات، لكل فئة لونها، وأيام الرحلة بين المدينة ومكة والمشاعر في شريط واحد.</p>
-<div class="facts">
-<div><b>الهدف</b><span>أن يفهم الحاج الباقة ويقارن بينها من أول نظرة.</span></div>
-<div><b>دوري</b><span>التصميم والموشن جرافيك.</span></div>
-<div><b>المخرجات</b><span>تصميم صفحات وعروض الباقات، وفيديو موشن يشرح فئات الباقات.</span></div>
-</div>
-</div>
-<div class="pmedia">
-<div class="sld" data-g="pkg" aria-roledescription="carousel" aria-label="باقات الراجحي"><div class="sld-t"><button type="button" class="sld-i" aria-label="صفحة الباقة"><img src="../media/rajhi/pkg-template.webp" alt="تصميم صفحة باقة Premium" loading="lazy"></button><button type="button" class="sld-i" aria-label="صورة 1"><img src="../media/rajhi/pkg-standard.webp" alt="غلاف الباقة الأساسية" loading="lazy"></button><button type="button" class="sld-i" aria-label="صورة 2"><img src="../media/rajhi/pkg-standard-days.webp" alt="أيام الباقة الأساسية" loading="lazy"></button><button type="button" class="sld-i" aria-label="صورة 3"><img src="../media/rajhi/pkg-premium.webp" alt="غلاف الباقة المتميزة" loading="lazy"></button><button type="button" class="sld-i" aria-label="صورة 4"><img src="../media/rajhi/pkg-premium-days.webp" alt="أيام الباقة المتميزة" loading="lazy"></button><button type="button" class="sld-i" aria-label="صورة 5"><img src="../media/rajhi/pkg-luxury.webp" alt="غلاف باقة الرفاهية" loading="lazy"></button><button type="button" class="sld-i" aria-label="صورة 6"><img src="../media/rajhi/pkg-luxury-days.webp" alt="أيام باقة الرفاهية" loading="lazy"></button></div><button type="button" class="sld-b prev" aria-label="السابق">›</button><button type="button" class="sld-b next" aria-label="التالي">‹</button><div class="sld-d" aria-hidden="true"></div></div><p class="cap">الأساسية · المتميزة · الرفاهية</p>
-<div class="pkg-vid"><button class="vtile" type="button" data-v="../media/rajhi/pkg-motion.mp4" aria-label="تشغيل فيديو موشن الباقات بالصوت"><video src="../media/rajhi/pkg-motion.mp4" poster="../media/rajhi/pkg-motion.jpg" muted loop playsinline preload="none"></video><span class="pl" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4l13 8-13 8z"/></svg></span></button><p class="cap">موشن جرافيك: فئات باقات الحج</p></div>
-</div>
-</div>
-
-<div class="proj flip reveal">
-<div class="pinfo">
-<p class="pk">3D Motion · Explainer</p>
-<h3>فيديو التسجيل في نسك</h3>
-<p class="brief">فيديو موشن ثلاثي الأبعاد يشرح للحاج خطوات التسجيل في منصة نسك حج بطريقة بسيطة.</p>
-<div class="facts">
-<div><b>الهدف</b><span>تبسيط خطوات التسجيل وتقليل أسئلة الحجاج.</span></div>
-<div><b>دوري</b><span>الفكرة والتصميم والموشن.</span></div>
-<div><b>المخرجات</b><span>فيديو موشن ثلاثي الأبعاد بصيغة عرضية.</span></div>
-</div>
-</div>
-<div class="pmedia">
-<button class="vtile wide" type="button" data-v="../media/rajhi/nusuk-reg.mp4" aria-label="تشغيل فيديو التسجيل في نسك بالصوت"><video src="../media/rajhi/nusuk-reg.mp4" poster="../media/rajhi/nusuk-reg.jpg" muted loop playsinline preload="none"></video><span class="pl" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4l13 8-13 8z"/></svg></span></button>
 <p class="cap">اضغط على الفيديو لتشغيله بالصوت</p>
 </div>
-</div>
 
-<div class="proj reveal">
+<div class="proj flip reveal">
 <div class="pinfo">
 <p class="pk">AI Video Production</p>
 <h3>إنتاج الفيديو بالذكاء الاصطناعي</h3>
 <p class="brief">فيديوهات قصيرة من الفكرة إلى المشهد النهائي باستخدام الذكاء الاصطناعي.</p>
 <div class="facts">
 <div><b>الهدف</b><span>إنتاج مشاهد بصرية مبتكرة بسرعة وبتكلفة أقل.</span></div>
-<div><b>دوري</b><span>صاحبة الفكرة، وكتابة المشهد، والإنتاج.</span></div>
 <div><b>المخرجات</b><span>فيديوهات قصيرة بصيغة عمودية.</span></div>
 </div>
 </div>
@@ -587,7 +571,6 @@ a.browser.site .open{position:absolute;bottom:12px;left:12px;padding:8px 14px;bo
 <p class="brief">إدارة الحساب من التخطيط إلى النشر والمتابعة، بمحتوى منتظم يخدم هدف العلامة.</p>
 <div class="facts">
 <div><b>الهدف</b><span>حضور منتظم ومحتوى يبني علاقة مع الجمهور.</span></div>
-<div><b>دوري</b><span>فريلانسر: التخطيط، والكتابة، والتصميم، والنشر.</span></div>
 <div><b>المخرجات</b><span>خطة محتوى، ومنشورات، وفيديوهات قصيرة.</span></div>
 </div>
 </div>
@@ -611,11 +594,10 @@ a.browser.site .open{position:absolute;bottom:12px;left:12px;padding:8px 14px;bo
 <div class="pinfo">
 <p class="pk">Content Marketing</p>
 <h3>التسويق بالمحتوى</h3>
-<p class="brief">محتوى قصير مكتوب ومصوّر لمنصات تيك توك وإنستقرام، مبني على فهم الجمهور.</p>
+<p class="brief">أكتب المحتوى كاملًا، وأقدّم المعلومة في المجال بطريقة إبداعية، من الفكرة والسكريبت إلى الفيديو المنشور على تيك توك وإنستقرام.</p>
 <div class="facts">
 <div><b>الهدف</b><span>الوصول لجمهور أوسع وزيادة التفاعل.</span></div>
-<div><b>دوري</b><span>فريلانسر: الفكرة، وكتابة السكريبت، والإنتاج.</span></div>
-<div><b>المخرجات</b><span>فيديوهات قصيرة ومنشورات.</span></div>
+<div><b>المخرجات</b><span>محتوى مكتوب كامل، وسكريبتات، وفيديوهات ومنشورات.</span></div>
 </div>
 </div>
 <div class="pmedia">
@@ -649,13 +631,12 @@ a.browser.site .open{position:absolute;bottom:12px;left:12px;padding:8px 14px;bo
 <p class="brief">خريطة مكة ثلاثية الأبعاد وعليها فنادق الشركة، ومنها يدخل الزائر جولة 360° في البهو والممرات والغرف. بالعربية والإنجليزية، وتعمل على الجوال.</p>
 <div class="facts">
 <div><b>الهدف</b><span>أن يرى الحاج فندقه وموقعه قبل أن يصل.</span></div>
-<div><b>دوري</b><span>صاحبة الفكرة، والتصميم والتنفيذ.</span></div>
 <div><b>المخرجات</b><span>موقع بخريطة ثلاثية الأبعاد، وجولات 360° للفنادق.</span></div>
 </div>
 </div>
 <div class="pmedia">
-<a class="browser site" href="https://amalbakhsh64-ui.github.io/alrajhi-hotels/" target="_blank" rel="noopener" aria-label="افتح جولة فنادق الراجحي"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="latin">alrajhi-hotels</span></div><img src="../media/rajhi/hotel-map.webp" alt="خريطة مكة ثلاثية الأبعاد وعليها فنادق الراجحي" loading="lazy"><span class="open">افتح الجولة ↗</span></a>
-<div class="two-sm"><img src="../media/rajhi/hotel-lobby.webp" alt="جولة 360° داخل بهو الفندق" loading="lazy"><img src="../media/rajhi/haram-night.webp" alt="الحرم في الخريطة ثلاثية الأبعاد" loading="lazy"></div>
+<a class="browser site" href="https://amalbakhsh64-ui.github.io/alrajhi-hotels/" target="_blank" rel="noopener" aria-label="افتح جولة فنادق الراجحي"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="latin">alrajhi-hotels</span></div><img src="../media/rajhi/map1.webp" alt="خريطة مكة ثلاثية الأبعاد وعليها فنادق الراجحي" loading="lazy"><span class="open">افتح الجولة ↗</span></a>
+<div class="two-sm"><img src="../media/rajhi/map3.webp" alt="منى والجمرات في الخريطة ثلاثية الأبعاد" loading="lazy"><img src="../media/rajhi/map2.webp" alt="مزدلفة في الخريطة ثلاثية الأبعاد" loading="lazy"></div>
 <p class="cap"><a href="https://amalbakhsh64-ui.github.io/alrajhi-hotels/mk3d/" target="_blank" rel="noopener" style="color:var(--lilac)">افتح خريطة مكة والمشاعر ثلاثية الأبعاد ↗</a></p>
 </div>
 </div>
@@ -663,18 +644,7 @@ a.browser.site .open{position:absolute;bottom:12px;left:12px;padding:8px 14px;bo
 </div>
 </section>
 
-<section class="auc locked" id="auction" aria-label="المزاد الفني الإلكتروني — معرض 360 درجة">
-<div class="view"><div class="scene" id="scene"></div></div>
-<div class="a-lock">
-<span class="pill"><span class="live" aria-hidden="true"></span>قيد التنفيذ · <span class="latin">In Development</span></span>
-<h2 class="metal">المزاد الفني الإلكتروني</h2>
-<button class="cta" type="button" id="enterGal">ادخل المعرض</button>
-</div>
-<div class="a-ui" style="top:70px"><button class="ghost" type="button" id="exitGal" style="pointer-events:auto;background:rgba(7,8,42,.65)">خروج من المعرض ✕</button></div>
-<div class="a-ui" style="bottom:24px"><div class="a-ctrl"><button class="ghost" type="button" id="turnR" aria-label="تدوير لليمين">→</button><span class="compass" aria-hidden="true"></span><span style="font-size:13px;color:var(--silver);padding:0 4px">اسحب للتجوّل 360°</span><button class="ghost" type="button" id="turnL" aria-label="تدوير لليسار">←</button></div></div>
-</section>
-
-<section class="sec" id="auction-idea" style="padding-top:50px">
+<section class="sec" id="auction-idea" style="padding-top:40px;padding-bottom:30px">
 <div class="neb neb-v" aria-hidden="true"></div>
 <div class="wrap">
 <div class="proj full reveal" style="margin-top:0">
@@ -684,14 +654,25 @@ a.browser.site .open{position:absolute;bottom:12px;left:12px;padding:8px 14px;bo
 <p class="brief">منصة مزاد لأندر الأعمال الفنية، مع معرض افتراضي 360° يتجوّل فيه الزائر بين القطع.</p>
 <div class="facts">
 <div><b>الهدف</b><span>مزاد على القطعة النادرة بوقت محدد، والسعر الأعلى يفوز.</span></div>
-<div><b>دوري</b><span>صاحبة الفكرة، والتصميم والتنفيذ.</span></div>
 <div><b>المخرجات</b><span>تصوّر المنصة، ومعرض افتراضي 360° تفاعلي.</span></div>
 </div>
 </div>
 </div>
-<p class="fineprint">القطع المعروضة في المعرض أمثلة توضيحية لفكرة المزاد.</p>
+
 </div>
 </section>
+<section class="auc locked" id="auction" aria-label="المزاد الفني الإلكتروني — معرض 360 درجة">
+<div class="view"><div class="scene" id="scene"></div></div>
+<div class="a-lock">
+<span class="pill"><span class="live" aria-hidden="true"></span>قيد التنفيذ · <span class="latin">In Development</span></span>
+<button class="cta" type="button" id="enterGal">ادخل المعرض</button>
+</div>
+<div class="a-ui" style="top:70px"><button class="ghost" type="button" id="exitGal" style="pointer-events:auto;background:rgba(7,8,42,.65)">خروج من المعرض ✕</button></div>
+<div class="a-ui" style="bottom:24px"><div class="a-ctrl"><button class="ghost" type="button" id="turnR" aria-label="تدوير لليمين">→</button><span class="compass" aria-hidden="true"></span><span style="font-size:13px;color:var(--silver);padding:0 4px">اسحب للتجوّل 360°</span><button class="ghost" type="button" id="turnL" aria-label="تدوير لليسار">←</button></div></div>
+</section>
+<p class="fineprint" style="margin:18px 0 0">القطع المعروضة في المعرض أمثلة توضيحية لفكرة المزاد.</p>
+
+
 
 <section class="sec" id="coach" style="padding-top:30px">
 <div class="neb neb-b" aria-hidden="true"></div>
@@ -703,7 +684,6 @@ a.browser.site .open{position:absolute;bottom:12px;left:12px;padding:8px 14px;bo
 <p class="brief">امتداد رقمي للنادي الرياضي، يرافق المشترك بالتمارين حتى خارج النادي.</p>
 <div class="facts">
 <div><b>الهدف</b><span>استمرار تجربة المشترك وارتباطه بالنادي خارج أوقات التمرين.</span></div>
-<div><b>دوري</b><span>صاحبة الفكرة، والتصميم والتنفيذ.</span></div>
 <div><b>المخرجات</b><span>شخصية مدربة افتراضية، وعرض دوران 360°، وفيديو تمرين.</span></div>
 </div>
 </div>
@@ -735,20 +715,19 @@ a.browser.site .open{position:absolute;bottom:12px;left:12px;padding:8px 14px;bo
 <div class="pinfo">
 <p class="pk">Business Automation</p>
 <h3>أتمتة الأعمال</h3>
-<p class="brief">ربط أدوات العمل ببعض، بحيث تنتقل البيانات وتُنجز المهام المتكررة تلقائيًا، مثل الرد على رسائل واتساب بزنس.</p>
+<p class="brief">ربط أدوات العمل ببعض، بحيث تنتقل البيانات وتُنجز المهام المتكررة تلقائيًا، من الردود والتنبيهات إلى تنظيم البيانات والتقارير وغيرها من مهام العمل اليومية.</p>
 </div>
 <div class="flow" aria-label="مثال على سير عمل مؤتمت">
 <span class="line" aria-hidden="true"></span><span class="dot" aria-hidden="true"></span>
-<div class="st" style="--d:0s"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 26l1.6-4.6A10 10 0 1 1 10 25Z"/></svg>رسالة من العميل</div>
-<div class="st" style="--d:1.5s"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="5"/><path d="M16 3v5M16 24v5M3 16h5M24 16h5M7 7l3.5 3.5M21.5 21.5 25 25M25 7l-3.5 3.5M10.5 21.5 7 25"/></svg>يستقبلها سير العمل</div>
-<div class="st" style="--d:3s"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="7" y="9" width="18" height="15" rx="4"/><path d="M16 4v5M12 16h.5M19.5 16h.5M12 20h8"/></svg>فهم الطلب</div>
-<div class="st" style="--d:4.5s"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 8h20v13H13l-5 4v-4H6Z"/><path d="m12 14 3 3 5-5"/></svg>رد تلقائي فوري</div>
-<div class="st" style="--d:6s"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="6" y="5" width="20" height="22" rx="2"/><path d="M11 11h10M11 16h10M11 21h6"/></svg>تسجيل البيانات</div>
+<div class="st" style="--d:0s"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 26l1.6-4.6A10 10 0 1 1 10 25Z"/></svg>طلب أو حدث جديد</div>
+<div class="st" style="--d:1.5s"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="5"/><path d="M16 3v5M16 24v5M3 16h5M24 16h5M7 7l3.5 3.5M21.5 21.5 25 25M25 7l-3.5 3.5M10.5 21.5 7 25"/></svg>يبدأ سير العمل</div>
+<div class="st" style="--d:3s"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="7" y="9" width="18" height="15" rx="4"/><path d="M16 4v5M12 16h.5M19.5 16h.5M12 20h8"/></svg>معالجة البيانات</div>
+<div class="st" style="--d:4.5s"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 8h20v13H13l-5 4v-4H6Z"/><path d="m12 14 3 3 5-5"/></svg>تنفيذ المهام تلقائيًا</div>
+<div class="st" style="--d:6s"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="6" y="5" width="20" height="22" rx="2"/><path d="M11 11h10M11 16h10M11 21h6"/></svg>تنبيه وتقرير</div>
 </div>
 <div class="facts" style="margin-top:10px">
-<div><b>الهدف</b><span>توفير وقت صاحب العمل، ورد أسرع على العملاء.</span></div>
-<div><b>دوري</b><span>تصميم سير العمل وبناؤه وتشغيله.</span></div>
-<div><b>المخرجات</b><span>أنظمة أتمتة تربط واتساب بزنس بأدوات العمل.</span></div>
+<div><b>الهدف</b><span>توفير وقت صاحب العمل وتقليل الأخطاء في المهام المتكررة.</span></div>
+<div><b>المخرجات</b><span>أنظمة أتمتة لمهام عمل متنوعة تربط الأدوات ببعض وتشتغل تلقائيًا.</span></div>
 <div><b>الأدوات</b><span class="tools"><span class="chip">n8n</span><span class="chip">Make</span></span></div>
 </div>
 </div>
@@ -760,7 +739,6 @@ a.browser.site .open{position:absolute;bottom:12px;left:12px;padding:8px 14px;bo
 <p class="brief">مواقع أصممها وأبرمجها بالكود، تعرض الأعمال بشكل احترافي وسريع.</p>
 <div class="facts">
 <div><b>الهدف</b><span>واجهة رقمية تعرض أعمال صاحب الموقع وتسهّل التواصل.</span></div>
-<div><b>دوري</b><span>التصميم والبرمجة.</span></div>
 <div><b>المخرجات</b><span>موقع أعمال لمصممة جرافيك.</span></div>
 </div>
 </div>
@@ -783,7 +761,7 @@ a.browser.site .open{position:absolute;bottom:12px;left:12px;padding:8px 14px;bo
 <span class="latin" style="font:italic 300 20px/1 'Cormorant Garamond',serif;letter-spacing:.12em;color:var(--lilac)">Hand made</span>
 </div>
 <div class="kw" id="kw">
-<button type="button" data-i="0" aria-label="افتح العمل ١"><img src="../media/koun/k1.jpg" alt="" loading="lazy"></button>
+<button type="button" data-i="0" aria-label="افتح العمل ١"><img src="../media/koun/k8.jpg" alt="" loading="lazy"></button>
 <button type="button" data-i="1" aria-label="افتح العمل ٢"><img src="../media/koun/k2.jpg" alt="" loading="lazy"></button>
 <button type="button" data-i="2" aria-label="افتح العمل ٣"><img src="../media/koun/k3.jpg" alt="" loading="lazy"></button>
 </div>
@@ -889,7 +867,7 @@ function closeVM(){ vmVid.pause(); vmVid.removeAttribute('src'); vmVid.load(); v
 $('#vmClose').addEventListener('click', closeVM);
 vm.addEventListener('click', e => { if (e.target === vm) closeVM(); });
 $$('.vtile[data-v]').forEach(b => b.addEventListener('click', () => openVM(b.dataset.v, b)));
-$$('.pkg-vid,.vtile.wide').forEach(el => new IntersectionObserver(es => es.forEach(en => { const v = el.querySelector('video'); en.isIntersecting && !reduce ? v.play().catch(()=>{}) : v.pause(); }), {threshold:.3}).observe(el));
+$$('.vtile.wide,.vtile.tall').forEach(el => new IntersectionObserver(es => es.forEach(en => { const v = (el.tagName==='VIDEO'?el:el.querySelector('video')); en.isIntersecting && !reduce ? v.play().catch(()=>{}) : v.pause(); }), {threshold:.3}).observe(el));
 new IntersectionObserver(es => es.forEach(en => $$('#aiRow video').forEach(v => en.isIntersecting && !reduce ? v.play().catch(()=>{}) : v.pause())), {threshold:.25}).observe($('#aiRow'));
 
 /* coach turntable: real 360° video; plays on its own (20 s per turn), drag scrubs it */
@@ -1002,7 +980,7 @@ $$('.sld').forEach(g => {
 
 
 /* KOUN works (small) */
-const works = [0,1,2].map(i => ({t:'', s:'', src:`../media/koun/k${i+1}.jpg`}));
+const works = [0,1,2].map(i => ({t:'', s:'', src:['../media/koun/k8.jpg','../media/koun/k2.jpg','../media/koun/k3.jpg'][i]}));
 $$('#kw button').forEach(b => b.addEventListener('click', () => openLB(works, +b.dataset.i, b)));
 
 /* content calendar */
