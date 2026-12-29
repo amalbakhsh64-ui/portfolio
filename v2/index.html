@@ -438,9 +438,12 @@ a.browser.site .open{position:absolute;bottom:12px;left:12px;padding:8px 14px;bo
 .shead.world{margin-bottom:clamp(26px,3.4vw,40px)}
 .intro{margin-bottom:clamp(20px,3vw,34px)}
 .nm{display:inline-block}
+.shead.world h2{line-height:1.32}
+.shead.world .k{margin-bottom:6px}
+.cw{gap:calc(var(--s)*.5)!important}
 .reslab{margin:0 0 8px;text-align:center;font:500 12px/1 'Manrope',sans-serif;letter-spacing:.3em;color:var(--lilac)}
 .snd{position:absolute;bottom:12px;left:12px;z-index:3;padding:7px 14px;border-radius:999px;background:rgba(7,8,42,.75);border:1px solid rgba(205,189,255,.4);font-size:13px;color:#fff}
-#nusukTile .pl{display:none}
+#nusukTile .pl,#pkgTile .pl{display:none}
 </style>
 </head>
 <body>
@@ -513,7 +516,7 @@ a.browser.site .open{position:absolute;bottom:12px;left:12px;padding:8px 14px;bo
 <h3>تصميم بوستات</h3>
 <div class="facts">
 <div class="fb"><b>النبذة</b><span>تصميم بوستات توعوية بالعربية والإنجليزية بهوية بصرية موحّدة، وتصاميم صفحات الباقات.</span></div>
-<div><b>الهدف</b><span>إيصال المعلومة بوضوح وبشكل يلفت الانتباه.</span></div>
+<div><b>الهدف</b><span>إيصال المعلومة بوضوح وبهوية بصرية موحّدة.</span></div>
 </div>
 </div>
 <div class="pmedia">
@@ -526,8 +529,8 @@ a.browser.site .open{position:absolute;bottom:12px;left:12px;padding:8px 14px;bo
 <p class="pk">Marketing Designs</p>
 <h3>تصميم الأفكار التسويقية</h3>
 <div class="facts">
-<div class="fb"><b>النبذة</b><span>تصميم أفكار تسويقية تحوّل رسالة المنتج إلى فكرة بصرية لافتة.</span></div>
-<div><b>الهدف</b><span>إيصال قيمة المنتج بفكرة بصرية مختصرة ولافتة.</span></div>
+<div class="fb"><b>النبذة</b><span>تصميم أفكار تسويقية تحوّل رسالة المنتج إلى فكرة بصرية.</span></div>
+<div><b>الهدف</b><span>إيصال قيمة المنتج بفكرة بصرية مختصرة.</span></div>
 </div>
 </div>
 <div class="pmedia">
@@ -548,7 +551,7 @@ a.browser.site .open{position:absolute;bottom:12px;left:12px;padding:8px 14px;bo
 <div><b>الهدف</b><span>تبسيط المعلومة وتحويلها إلى قصة بصرية سهلة الفهم.</span></div>
 </div>
 </div>
-<div class="pmedia"><button class="vtile wide" id="nusukTile" type="button" aria-label="تشغيل أو كتم صوت فيديو التسجيل في نسك"><video src="../media/rajhi/nusuk-reg.mp4" poster="../media/rajhi/nusuk-reg.jpg" muted loop playsinline preload="metadata"></video><span class="snd" id="nusukSnd" hidden>🔇 اضغط لتشغيل الصوت</span><span class="pl" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4l13 8-13 8z"/></svg></span></button><p class="cap">3D · خطوات التسجيل في نسك</p></div>
+<div class="pmedia"><button class="vtile wide" id="nusukTile" type="button" aria-label="تشغيل أو كتم صوت فيديو التسجيل في نسك"><video src="../media/rajhi/nusuk-reg.mp4" poster="../media/rajhi/nusuk-reg.jpg" muted loop playsinline preload="metadata"></video><span class="snd" hidden>🔇 اضغط لتشغيل الصوت</span><span class="pl" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4l13 8-13 8z"/></svg></span></button><p class="cap">3D · خطوات التسجيل في نسك</p></div>
 <p class="cap">يشتغل الفيديو بالصوت تلقائيًا عند الوصول إليه</p>
 </div>
 
@@ -561,8 +564,8 @@ a.browser.site .open{position:absolute;bottom:12px;left:12px;padding:8px 14px;bo
 <div><b>الهدف</b><span>أن يفهم الحاج الفرق بين الباقات ويختار الأنسب له بسرعة.</span></div>
 </div>
 </div>
-<div class="solo" style="margin-top:0"><button class="vtile tall" type="button" data-v="../media/rajhi/pkg-motion.mp4" aria-label="تشغيل فيديو فئات الباقات بالصوت"><video src="../media/rajhi/pkg-motion.mp4" poster="../media/rajhi/pkg-motion.jpg" muted loop playsinline preload="none"></video><span class="pl" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4l13 8-13 8z"/></svg></span></button></div>
-<p class="cap">اضغط على الفيديو لتشغيله بالصوت</p>
+<div class="solo" style="margin-top:0"><button class="vtile tall" id="pkgTile" type="button" aria-label="تشغيل أو كتم صوت فيديو باقات الحج"><video src="../media/rajhi/pkg-motion.mp4" poster="../media/rajhi/pkg-motion.jpg" muted loop playsinline preload="metadata"></video><span class="snd" hidden>🔇 اضغط لتشغيل الصوت</span><span class="pl" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4l13 8-13 8z"/></svg></span></button></div>
+<p class="cap">يشتغل الفيديو بالصوت تلقائيًا عند الوصول إليه</p>
 </div>
 
 <div class="proj flip reveal">
@@ -656,14 +659,14 @@ a.browser.site .open{position:absolute;bottom:12px;left:12px;padding:8px 14px;bo
 <h2>تطوير الأعمال والابتكار</h2>
 <p class="en">BUSINESS DEVELOPMENT &amp; INNOVATION</p>
 </div>
-<p class="intro reveal">أفكار رقمية تفاعلية تخدم أصحاب الأعمال وتقرّب الخدمة من العميل. كل الأفكار هنا من تصوري وتصميمي وتنفيذي.</p>
+<p class="intro reveal">أفكار رقمية تفاعلية تخدم أصحاب الأعمال وتقرّب الخدمة من العميل.</p>
 
 <div class="proj reveal" id="tour">
 <div class="pinfo">
 <p class="pk">Interactive Map Tour</p>
-<h3>جولة الراجحي التفاعلية</h3>
+<h3>جولات تفاعلية</h3>
 <div class="facts">
-<div class="fb"><b>النبذة</b><span>خريطة مكة ثلاثية الأبعاد عليها فنادق الشركة، ومنها جولة 360° في البهو والممرات والغرف، بالعربية والإنجليزية.</span></div>
+<div class="fb"><b>النبذة</b><span>خريطة مكة ثلاثية الأبعاد مع إظهار موقع فنادق الشركة، وجولة 360° داخل الفندق وجميع مرافقه.</span></div>
 <div><b>الهدف</b><span>أن يرى الحاج فندقه وموقعه قبل أن يصل.</span></div>
 </div>
 </div>
@@ -740,15 +743,15 @@ a.browser.site .open{position:absolute;bottom:12px;left:12px;padding:8px 14px;bo
 <h2>الأتمتة والتقنية</h2>
 <p class="en">AUTOMATION &amp; TECH</p>
 </div>
-<p class="intro reveal">أبني أنظمة تشتغل عن صاحب العمل في المهام المتكررة، وأصمم وأبرمج مواقع تعرض شغله بشكل احترافي.</p>
+<p class="intro reveal">أبني أنظمة تشتغل عن صاحب العمل في المهام المتكررة، وأصمم مواقع تعرض عمله بشكل احترافي.</p>
 
 <div class="proj full reveal">
 <div class="pinfo">
 <p class="pk">Business Automation</p>
 <h3>أتمتة الأعمال</h3>
 <div class="facts">
-<div class="fb"><b>النبذة</b><span>ربط أدوات العمل ببعض لتنتقل البيانات وتُنجز المهام المتكررة تلقائيًا، من الردود والتنبيهات إلى تنظيم البيانات والتقارير.</span></div>
-<div><b>الهدف</b><span>توفير وقت صاحب العمل وتقليل الأخطاء في المهام المتكررة.</span></div>
+<div class="fb"><b>النبذة</b><span>أتمتة الأعمال وبناء أنظمة عمل متكاملة تشيل شغل فريق كامل: بناء سير العمل (Workflows)، وإنتاج موظفين بالذكاء الاصطناعي، وربط أدوات العمل ببعض، وتنفيذ مشاريع أتمتة ضخمة.</span></div>
+<div><b>الهدف</b><span>توفير وقت وجهد صاحب العمل، ورفع إنتاجية الفريق بأنظمة تشتغل تلقائيًا.</span></div>
 <div><b>الأدوات</b><span class="tools"><span class="chip">n8n</span><span class="chip">Make</span></span></div>
 </div>
 </div>
@@ -898,7 +901,7 @@ function closeVM(){ vmVid.pause(); vmVid.removeAttribute('src'); vmVid.load(); v
 $('#vmClose').addEventListener('click', closeVM);
 vm.addEventListener('click', e => { if (e.target === vm) closeVM(); });
 $$('.vtile[data-v]').forEach(b => b.addEventListener('click', () => openVM(b.dataset.v, b)));
-$$('.vtile.tall').forEach(el => new IntersectionObserver(es => es.forEach(en => { const v = (el.tagName==='VIDEO'?el:el.querySelector('video')); en.isIntersecting && !reduce ? v.play().catch(()=>{}) : v.pause(); }), {threshold:.3}).observe(el));
+$$('.vtile.tall:not(#pkgTile)').forEach(el => new IntersectionObserver(es => es.forEach(en => { const v = (el.tagName==='VIDEO'?el:el.querySelector('video')); en.isIntersecting && !reduce ? v.play().catch(()=>{}) : v.pause(); }), {threshold:.3}).observe(el));
 new IntersectionObserver(es => es.forEach(en => $$('#aiRow video').forEach(v => en.isIntersecting && !reduce ? v.play().catch(()=>{}) : v.pause())), {threshold:.25}).observe($('#aiRow'));
 
 /* coach turntable: real 360° video; plays on its own (20 s per turn), drag scrubs it */
@@ -1011,14 +1014,14 @@ $$('.sld').forEach(g => {
 
 
 
-/* Nusuk video: plays with sound while in view, stops when scrolled away */
-(() => { const t = $('#nusukTile'); if (!t) return; const v = t.querySelector('video'), b = $('#nusukSnd'); let inView = false;
-  const go = () => { v.muted = false; v.play().then(() => { b.hidden = true; }).catch(() => { v.muted = true; v.play().catch(()=>{}); b.hidden = false; }); };
-  new IntersectionObserver(es => es.forEach(en => { inView = en.isIntersecting; if (inView) go(); else { v.pause(); } }), {threshold:.55}).observe(t);
-  t.addEventListener('click', () => { if (v.muted) { v.muted = false; v.play(); b.hidden = true; } else { v.muted = true; b.hidden = false; } });
-  const unlock = () => { if (inView && v.muted && !b.hidden) { v.muted = false; v.play().then(() => b.hidden = true).catch(()=>{}); } };
-  ['pointerdown','keydown','touchstart'].forEach(e => addEventListener(e, unlock, {passive:true}));
-})();
+/* Rajhi motion videos: play with sound while in view, stop when scrolled away */
+const live = [];
+['#nusukTile','#pkgTile'].forEach(sel => { const t = $(sel); if (!t) return; const v = t.querySelector('video'), b = t.querySelector('.snd'); const o = {v, b, inView:false};
+  live.push(o);
+  const go = () => { live.forEach(x => { if (x !== o) x.v.pause(); }); v.muted = false; v.play().then(() => { b.hidden = true; }).catch(() => { v.muted = true; v.play().catch(()=>{}); b.hidden = false; }); };
+  new IntersectionObserver(es => es.forEach(en => { o.inView = en.isIntersecting; if (o.inView) go(); else v.pause(); }), {threshold:.55}).observe(t);
+  t.addEventListener('click', () => { if (v.muted) { v.muted = false; v.play(); b.hidden = true; } else { v.muted = true; b.hidden = false; } }); });
+['pointerdown','keydown','touchstart'].forEach(e => addEventListener(e, () => live.forEach(o => { if (o.inView && o.v.muted && !o.b.hidden) { o.v.muted = false; o.v.play().then(() => o.b.hidden = true).catch(()=>{}); } }), {passive:true}));
 
 /* KOUN works (small) */
 const works = [0,1,2].map(i => ({t:'', s:'', src:['../media/koun/k9.jpg','../media/koun/k2.jpg','../media/koun/k3.jpg'][i]}));
