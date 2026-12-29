@@ -81,7 +81,7 @@ nav a:hover{color:#fff}
 .hero{position:relative;height:100vh;min-height:760px;overflow:hidden}
 .hero canvas{position:absolute;inset:0;width:100%;height:100%}
 .hero-title{position:absolute;top:15%;left:0;right:0;text-align:center;padding:0 20px;direction:ltr;z-index:3}
-.hero-title h1{margin:0;font:300 clamp(40px,7.6vw,120px)/1.15 'Cormorant Garamond',serif;letter-spacing:.08em}
+.hero-title h1{margin:0;font:300 clamp(38px,7vw,112px)/1.15 'Cormorant Garamond',serif;letter-spacing:.08em}
 .cubes{position:absolute;left:0;right:0;top:38%;bottom:4%;z-index:2}
 .cw{all:unset;cursor:pointer;position:absolute;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;gap:26px;--s:clamp(96px,10vw,150px)}
 .cw .tilt{perspective:900px;transform:rotateX(calc(var(--my,0)*-14deg)) rotateY(calc(var(--mx,0)*20deg));transition:transform .4s ease-out}
@@ -431,6 +431,16 @@ a.browser.site .open{position:absolute;bottom:12px;left:12px;padding:8px 14px;bo
 .pmedia>.browser{max-width:780px;margin:0 auto}
 .three-sm{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
 .three-sm img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:10px;border:1px solid rgba(157,182,255,.25)}
+
+.facts div.fb{flex:1.6 1 0}
+.sec{padding:clamp(50px,6vw,84px) 0}
+.proj,.proj.flip{margin-top:clamp(40px,5vw,68px)!important}
+.shead.world{margin-bottom:clamp(26px,3.4vw,40px)}
+.intro{margin-bottom:clamp(20px,3vw,34px)}
+.nm{display:inline-block}
+.reslab{margin:0 0 8px;text-align:center;font:500 12px/1 'Manrope',sans-serif;letter-spacing:.3em;color:var(--lilac)}
+.snd{position:absolute;bottom:12px;left:12px;z-index:3;padding:7px 14px;border-radius:999px;background:rgba(7,8,42,.75);border:1px solid rgba(205,189,255,.4);font-size:13px;color:#fff}
+#nusukTile .pl{display:none}
 </style>
 </head>
 <body>
@@ -452,7 +462,7 @@ a.browser.site .open{position:absolute;bottom:12px;left:12px;padding:8px 14px;bo
 <section class="hero" id="top">
 <canvas id="heroCv" aria-hidden="true"></canvas>
 <div class="hero-title">
-<h1 class="metal">AMAL AFZAL BAKHSH</h1>
+<h1><span class="metal nm">AMAL AFZAL</span> <span class="metal nm">BAKHSH</span></h1>
 </div>
 <div class="cubes" id="cubes">
 <a class="cw c-art" href="#design" style="left:84%;top:36%" aria-label="عالم التصميم والموشن جرافيك">
@@ -460,7 +470,7 @@ a.browser.site .open{position:absolute;bottom:12px;left:12px;padding:8px 14px;bo
 <div class="core"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 12 L72 52 L50 88 L28 52 Z" fill="none" stroke="#CDBDFF" stroke-width="3"/><circle cx="50" cy="52" r="6" fill="#fff"/><line x1="50" y1="12" x2="50" y2="46" stroke="#EEF0FF" stroke-width="2"/></svg><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="38" cy="44" r="22" fill="#B79BFF" opacity=".7"/><rect x="46" y="46" width="34" height="34" fill="#9DB6FF" opacity=".7"/></svg></div>
 <i class="f f1"></i><i class="f f2"></i><i class="f f3"></i><i class="f f4"></i><i class="f f5"></i><i class="f f6"></i>
 </div></div>
-<span class="lab"><b>التصميم والموشن</b><span>Design</span></span>
+<span class="lab"><b>التصميم والموشن جرافيك</b><span>Design</span></span>
 </a>
 <a class="cw c-med" href="#media" style="left:61%;top:64%" aria-label="عالم التسويق">
 <div class="tilt"><div class="cube">
@@ -501,14 +511,13 @@ a.browser.site .open{position:absolute;bottom:12px;left:12px;padding:8px 14px;bo
 <div class="pinfo">
 <p class="pk">Social Media Design</p>
 <h3>تصميم بوستات</h3>
-<p class="brief">بوستات توعوية بالعربية والإنجليزية بهوية بصرية موحّدة، وتصاميم لصفحات الباقات.</p>
 <div class="facts">
+<div class="fb"><b>النبذة</b><span>تصميم بوستات توعوية بالعربية والإنجليزية بهوية بصرية موحّدة، وتصاميم صفحات الباقات.</span></div>
 <div><b>الهدف</b><span>إيصال المعلومة بوضوح وبشكل يلفت الانتباه.</span></div>
-<div><b>المخرجات</b><span>بوستات لمنصات التواصل، وتصاميم صفحات الباقات.</span></div>
 </div>
 </div>
 <div class="pmedia">
-<div class="sld" data-g="posts" aria-roledescription="carousel" aria-label="تصميم بوستات"><div class="sld-t"><button type="button" class="sld-i" aria-label="تصميم 1"><img src="../media/rajhi/p-nusuk-ar.webp" alt="منشور طريقك إلى مكة يبدأ من نسك حج" loading="lazy"></button><button type="button" class="sld-i" aria-label="تصميم 2"><img src="../media/rajhi/p-sai-ar.webp" alt="منشور سلسلة مناسك الحج: السعي" loading="lazy"></button><button type="button" class="sld-i" aria-label="تصميم 3"><img src="../media/rajhi/p-ihram-en.webp" alt="منشور سلسلة مناسك الحج: الإحرام" loading="lazy"></button><button type="button" class="sld-i" aria-label="تصميم 4"><img src="../media/rajhi/p-nusuk-en.webp" alt="منشور Your Way to Makkah" loading="lazy"></button><button type="button" class="sld-i" aria-label="تصميم 5"><img src="../media/rajhi/pkg-a.webp" alt="تصميم صفحة باقة حج" loading="lazy"></button><button type="button" class="sld-i" aria-label="تصميم 6"><img src="../media/rajhi/pkg-b.webp" alt="تصميم صفحة باقة حج" loading="lazy"></button></div><button type="button" class="sld-b prev" aria-label="السابق">›</button><button type="button" class="sld-b next" aria-label="التالي">‹</button><div class="sld-d" aria-hidden="true"></div></div>
+<div class="sld" data-g="posts" aria-roledescription="carousel" aria-label="تصميم بوستات"><div class="sld-t"><button type="button" class="sld-i" aria-label="تصميم 1"><img src="../media/rajhi/p-nusuk-ar.webp" alt="منشور طريقك إلى مكة يبدأ من نسك حج" loading="lazy"></button><button type="button" class="sld-i" aria-label="تصميم 2"><img src="../media/rajhi/p-sai-ar.webp" alt="منشور سلسلة مناسك الحج: السعي" loading="lazy"></button><button type="button" class="sld-i" aria-label="تصميم 3"><img src="../media/rajhi/p-ihram-en.webp" alt="منشور سلسلة مناسك الحج: الإحرام" loading="lazy"></button><button type="button" class="sld-i" aria-label="تصميم 5"><img src="../media/rajhi/pkg-a.webp" alt="تصميم صفحة باقة حج" loading="lazy"></button><button type="button" class="sld-i" aria-label="تصميم 6"><img src="../media/rajhi/pkg-b.webp" alt="تصميم صفحة باقة حج" loading="lazy"></button></div><button type="button" class="sld-b prev" aria-label="السابق">›</button><button type="button" class="sld-b next" aria-label="التالي">‹</button><div class="sld-d" aria-hidden="true"></div></div>
 </div>
 </div>
 
@@ -516,10 +525,9 @@ a.browser.site .open{position:absolute;bottom:12px;left:12px;padding:8px 14px;bo
 <div class="pinfo">
 <p class="pk">Marketing Designs</p>
 <h3>تصميم الأفكار التسويقية</h3>
-<p class="brief">تصاميم تسويقية تحوّل رسالة المنتج إلى فكرة بصرية تلفت الانتباه.</p>
 <div class="facts">
+<div class="fb"><b>النبذة</b><span>تصميم أفكار تسويقية تحوّل رسالة المنتج إلى فكرة بصرية لافتة.</span></div>
 <div><b>الهدف</b><span>إيصال قيمة المنتج بفكرة بصرية مختصرة ولافتة.</span></div>
-<div><b>المخرجات</b><span>تصاميم منشورات تسويقية.</span></div>
 </div>
 </div>
 <div class="pmedia">
@@ -535,13 +543,12 @@ a.browser.site .open{position:absolute;bottom:12px;left:12px;padding:8px 14px;bo
 <div class="pinfo">
 <p class="pk">Motion Graphics</p>
 <h3>موشن جرافيك</h3>
-<p class="brief">فيديو موشن ثلاثي الأبعاد يشرح للحاج التسجيل في منصة نسك حج خطوة بخطوة بطريقة بسيطة وجذابة.</p>
 <div class="facts">
+<div class="fb"><b>النبذة</b><span>إنتاج فيديو موشن ثلاثي الأبعاد يشرح خطوات التسجيل في منصة نسك حج بطريقة بسيطة وجذابة.</span></div>
 <div><b>الهدف</b><span>تبسيط المعلومة وتحويلها إلى قصة بصرية سهلة الفهم.</span></div>
-<div><b>المخرجات</b><span>فيديو موشن ثلاثي الأبعاد يشرح خطوات التسجيل في نسك.</span></div>
 </div>
 </div>
-<div class="pmedia"><button class="vtile wide" type="button" data-v="../media/rajhi/nusuk-reg.mp4" aria-label="تشغيل فيديو التسجيل في نسك بالصوت"><video src="../media/rajhi/nusuk-reg.mp4" poster="../media/rajhi/nusuk-reg.jpg" muted loop playsinline preload="none"></video><span class="pl" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4l13 8-13 8z"/></svg></span></button><p class="cap">3D · خطوات التسجيل في نسك</p></div>
+<div class="pmedia"><button class="vtile wide" id="nusukTile" type="button" aria-label="تشغيل أو كتم صوت فيديو التسجيل في نسك"><video src="../media/rajhi/nusuk-reg.mp4" poster="../media/rajhi/nusuk-reg.jpg" muted loop playsinline preload="metadata"></video><span class="snd" id="nusukSnd" hidden>🔇 اضغط لتشغيل الصوت</span><span class="pl" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4l13 8-13 8z"/></svg></span></button><p class="cap">3D · خطوات التسجيل في نسك</p></div>
 <p class="cap">اضغط على الفيديو لتشغيله بالصوت</p>
 </div>
 
@@ -549,10 +556,9 @@ a.browser.site .open{position:absolute;bottom:12px;left:12px;padding:8px 14px;bo
 <div class="pinfo">
 <p class="pk">Motion Graphics · Vertical</p>
 <h3>فيديو باقات الحج</h3>
-<p class="brief">فيديو موشن طولي يعرّف الحاج بفئات باقات الحج والفرق بينها، بشكل يناسب الجوال ومنصات التواصل.</p>
 <div class="facts">
+<div class="fb"><b>النبذة</b><span>إنتاج فيديو موشن طولي يعرّف بفئات باقات الحج والفرق بينها، بشكل يناسب شاشة الجوال.</span></div>
 <div><b>الهدف</b><span>أن يفهم الحاج الفرق بين الباقات ويختار الأنسب له بسرعة.</span></div>
-<div><b>المخرجات</b><span>فيديو موشن طولي يشرح فئات الباقات.</span></div>
 </div>
 </div>
 <div class="solo" style="margin-top:0"><button class="vtile tall" type="button" data-v="../media/rajhi/pkg-motion.mp4" aria-label="تشغيل فيديو فئات الباقات بالصوت"><video src="../media/rajhi/pkg-motion.mp4" poster="../media/rajhi/pkg-motion.jpg" muted loop playsinline preload="none"></video><span class="pl" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4l13 8-13 8z"/></svg></span></button></div>
@@ -563,10 +569,9 @@ a.browser.site .open{position:absolute;bottom:12px;left:12px;padding:8px 14px;bo
 <div class="pinfo">
 <p class="pk">AI Video Production</p>
 <h3>إنتاج الفيديو بالذكاء الاصطناعي</h3>
-<p class="brief">فيديوهات قصيرة من الفكرة إلى المشهد النهائي باستخدام الذكاء الاصطناعي.</p>
 <div class="facts">
+<div class="fb"><b>النبذة</b><span>إنتاج فيديوهات قصيرة بالذكاء الاصطناعي، من الفكرة وكتابة المشهد إلى الفيديو النهائي.</span></div>
 <div><b>الهدف</b><span>إنتاج مشاهد بصرية مبتكرة بسرعة وبتكلفة أقل.</span></div>
-<div><b>المخرجات</b><span>فيديوهات قصيرة بصيغة عمودية.</span></div>
 </div>
 </div>
 <div class="pmedia">
@@ -599,10 +604,9 @@ a.browser.site .open{position:absolute;bottom:12px;left:12px;padding:8px 14px;bo
 <div class="pinfo">
 <p class="pk">Social Media Management</p>
 <h3>إدارة حسابات التواصل الاجتماعي</h3>
-<p class="brief">إدارة الحساب من التخطيط إلى النشر والمتابعة، بمحتوى منتظم يخدم هدف العلامة.</p>
 <div class="facts">
+<div class="fb"><b>النبذة</b><span>إدارة الحسابات من التخطيط إلى النشر والمتابعة، بمحتوى منتظم يخدم هدف العلامة.</span></div>
 <div><b>الهدف</b><span>حضور منتظم ومحتوى يبني علاقة مع الجمهور.</span></div>
-<div><b>المخرجات</b><span>خطة محتوى، ومنشورات، وفيديوهات قصيرة.</span></div>
 </div>
 </div>
 <div class="pmedia">
@@ -625,20 +629,19 @@ a.browser.site .open{position:absolute;bottom:12px;left:12px;padding:8px 14px;bo
 <div class="pinfo">
 <p class="pk">Content Marketing</p>
 <h3>التسويق بالمحتوى</h3>
-<p class="brief">أكتب المحتوى كاملًا، وأقدّم المعلومة في المجال بطريقة إبداعية، من الفكرة والسكريبت إلى الفيديو المنشور على تيك توك وإنستقرام.</p>
 <div class="facts">
+<div class="fb"><b>النبذة</b><span>كتابة المحتوى بمختلف أنواعه، وتقديم المعلومة في المجال بأسلوب إبداعي، من الفكرة والسكريبت إلى المحتوى المنشور.</span></div>
 <div><b>الهدف</b><span>الوصول لجمهور أوسع وزيادة التفاعل.</span></div>
-<div><b>المخرجات</b><span>محتوى مكتوب كامل، وسكريبتات، وفيديوهات ومنشورات.</span></div>
 </div>
 </div>
 <div class="pmedia">
-<div class="sld light" data-g="ana" aria-roledescription="carousel" aria-label="لقطات من إحصائيات المحتوى"><div class="sld-t">
+<p class="reslab">النتائج</p><div class="sld light" data-g="ana" aria-roledescription="carousel" aria-label="لقطات من إحصائيات المحتوى"><div class="sld-t">
 <button type="button" class="sld-i" aria-label="صورة ١"><img src="../media/mkt/a1.jpg" alt="إحصائيات فيديو تيك توك" loading="lazy"></button>
 <button type="button" class="sld-i" aria-label="صورة ٢"><img src="../media/mkt/a2.jpg" alt="منحنى المشاهدات" loading="lazy"></button>
 <button type="button" class="sld-i" aria-label="صورة ٣"><img src="../media/mkt/a3.jpg" alt="إحصائيات فيديو تيك توك" loading="lazy"></button>
 <button type="button" class="sld-i" aria-label="صورة ٤"><img src="../media/mkt/a4.jpg" alt="أنواع المشاهدين" loading="lazy"></button>
 </div><button type="button" class="sld-b prev" aria-label="السابق">›</button><button type="button" class="sld-b next" aria-label="التالي">‹</button><div class="sld-d" aria-hidden="true"></div></div>
-<p class="cap">لقطات من إحصائيات المحتوى</p>
+<p class="cap">نتائج التسويق بالمحتوى: لقطات من إحصائيات محتوى منشور، تُظهر المشاهدات والتفاعل والمتابعين الجدد.</p>
 </div>
 </div>
 </div>
@@ -659,10 +662,9 @@ a.browser.site .open{position:absolute;bottom:12px;left:12px;padding:8px 14px;bo
 <div class="pinfo">
 <p class="pk">Interactive Map Tour</p>
 <h3>جولة الراجحي التفاعلية</h3>
-<p class="brief">خريطة مكة ثلاثية الأبعاد وعليها فنادق الشركة، ومنها يدخل الزائر جولة 360° في البهو والممرات والغرف. بالعربية والإنجليزية، وتعمل على الجوال.</p>
 <div class="facts">
+<div class="fb"><b>النبذة</b><span>خريطة مكة ثلاثية الأبعاد عليها فنادق الشركة، ومنها جولة 360° في البهو والممرات والغرف، بالعربية والإنجليزية.</span></div>
 <div><b>الهدف</b><span>أن يرى الحاج فندقه وموقعه قبل أن يصل.</span></div>
-<div><b>المخرجات</b><span>موقع بخريطة ثلاثية الأبعاد، وجولات 360° للفنادق.</span></div>
 </div>
 </div>
 <div class="pmedia">
@@ -682,10 +684,9 @@ a.browser.site .open{position:absolute;bottom:12px;left:12px;padding:8px 14px;bo
 <div class="pinfo">
 <p class="pk">The Rare Collection</p>
 <h3>المزاد الفني الإلكتروني</h3>
-<p class="brief">منصة مزاد لأندر الأعمال الفنية، مع معرض افتراضي 360° يتجوّل فيه الزائر بين القطع.</p>
 <div class="facts">
+<div class="fb"><b>النبذة</b><span>منصة مزاد لأندر الأعمال الفنية، مع معرض افتراضي 360° للتجوّل بين القطع.</span></div>
 <div><b>الهدف</b><span>مزاد على القطعة النادرة بوقت محدد، والسعر الأعلى يفوز.</span></div>
-<div><b>المخرجات</b><span>تصوّر المنصة، ومعرض افتراضي 360° تفاعلي.</span></div>
 </div>
 </div>
 </div>
@@ -705,17 +706,16 @@ a.browser.site .open{position:absolute;bottom:12px;left:12px;padding:8px 14px;bo
 
 
 
-<section class="sec" id="coach" style="padding-top:clamp(90px,10vw,130px)">
+<section class="sec" id="coach" style="padding-top:clamp(70px,8vw,100px)">
 <div class="neb neb-b" aria-hidden="true"></div>
 <div class="wrap">
 <div class="proj flip reveal" style="margin-top:0">
 <div class="pinfo">
 <p class="pk">Virtual Fitness Coach</p>
 <h3>المدرب الرياضي الافتراضي</h3>
-<p class="brief">امتداد رقمي للنادي الرياضي، يرافق المشترك بالتمارين حتى خارج النادي.</p>
 <div class="facts">
+<div class="fb"><b>النبذة</b><span>امتداد رقمي للنادي الرياضي: مدربة افتراضية تدرّب كل مشترك على العضلة التي يريد تمرينها، حتى خارج النادي.</span></div>
 <div><b>الهدف</b><span>استمرار تجربة المشترك وارتباطه بالنادي خارج أوقات التمرين.</span></div>
-<div><b>المخرجات</b><span>مدربة افتراضية تدرّب كل مشترك على العضلة التي يريد تمرينها، مع عرض دوران 360° وفيديو تمرين.</span></div>
 </div>
 </div>
 <div class="pmedia">
@@ -746,7 +746,11 @@ a.browser.site .open{position:absolute;bottom:12px;left:12px;padding:8px 14px;bo
 <div class="pinfo">
 <p class="pk">Business Automation</p>
 <h3>أتمتة الأعمال</h3>
-<p class="brief">ربط أدوات العمل ببعض، بحيث تنتقل البيانات وتُنجز المهام المتكررة تلقائيًا، من الردود والتنبيهات إلى تنظيم البيانات والتقارير وغيرها من مهام العمل اليومية.</p>
+<div class="facts">
+<div class="fb"><b>النبذة</b><span>ربط أدوات العمل ببعض لتنتقل البيانات وتُنجز المهام المتكررة تلقائيًا، من الردود والتنبيهات إلى تنظيم البيانات والتقارير.</span></div>
+<div><b>الهدف</b><span>توفير وقت صاحب العمل وتقليل الأخطاء في المهام المتكررة.</span></div>
+<div><b>الأدوات</b><span class="tools"><span class="chip">n8n</span><span class="chip">Make</span></span></div>
+</div>
 </div>
 <div class="flow" aria-label="مثال على سير عمل مؤتمت">
 <span class="line" aria-hidden="true"></span><span class="dot" aria-hidden="true"></span>
@@ -756,10 +760,6 @@ a.browser.site .open{position:absolute;bottom:12px;left:12px;padding:8px 14px;bo
 <div class="st" style="--d:4.5s"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 8h20v13H13l-5 4v-4H6Z"/><path d="m12 14 3 3 5-5"/></svg>تنفيذ المهام تلقائيًا</div>
 <div class="st" style="--d:6s"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="6" y="5" width="20" height="22" rx="2"/><path d="M11 11h10M11 16h10M11 21h6"/></svg>تنبيه وتقرير</div>
 </div>
-<div class="facts" style="margin-top:10px">
-<div><b>الهدف</b><span>توفير وقت صاحب العمل وتقليل الأخطاء في المهام المتكررة.</span></div>
-<div><b>المخرجات</b><span>أنظمة أتمتة لمهام عمل متنوعة تربط الأدوات ببعض وتشتغل تلقائيًا.</span></div>
-<div><b>الأدوات</b><span class="tools"><span class="chip">n8n</span><span class="chip">Make</span></span></div>
 </div>
 </div>
 
@@ -767,10 +767,9 @@ a.browser.site .open{position:absolute;bottom:12px;left:12px;padding:8px 14px;bo
 <div class="pinfo">
 <p class="pk">Website Design &amp; Development</p>
 <h3>تصميم وبرمجة المواقع</h3>
-<p class="brief">مواقع أصممها وأبرمجها بالكود، تعرض الأعمال بشكل احترافي وسريع.</p>
 <div class="facts">
+<div class="fb"><b>النبذة</b><span>تصميم وبرمجة مواقع بالكود، تعرض الأعمال بشكل احترافي وسريع.</span></div>
 <div><b>الهدف</b><span>واجهة رقمية تعرض أعمال صاحب الموقع وتسهّل التواصل.</span></div>
-<div><b>المخرجات</b><span>موقع أعمال لمصممة جرافيك.</span></div>
 </div>
 </div>
 <div class="pmedia">
@@ -784,6 +783,7 @@ a.browser.site .open{position:absolute;bottom:12px;left:12px;padding:8px 14px;bo
 <section class="sec" id="koun" style="padding-top:40px">
 <div class="neb neb-p" aria-hidden="true"></div>
 <div class="wrap">
+<div class="shead reveal" style="margin-bottom:22px"><p class="k">Personal Work</p><h2 style="font-size:clamp(26px,3vw,38px)">من أعمالي الفنية الخاصة</h2></div>
 <div class="koun-s reveal">
 <div class="kt">
 <div class="k-logo"><img src="../media/koun-logo-light.png" alt="شعار كون"><i style="top:6%;left:8%"></i><i style="top:22%;right:2%;animation-delay:.7s"></i><i style="top:52%;left:-6%;animation-delay:1.4s"></i><i style="top:70%;right:-4%;animation-delay:2.1s"></i></div>
@@ -801,7 +801,7 @@ a.browser.site .open{position:absolute;bottom:12px;left:12px;padding:8px 14px;bo
 </section>
 
 <section class="connect" id="connect">
-<div class="shead" style="margin-bottom:28px"><p class="k">Connect</p><h2 class="serif metal latin" style="font-family:'Cormorant Garamond',serif;font-weight:300;letter-spacing:.08em;font-size:clamp(32px,6vw,86px)">AMAL AFZAL BAKHSH</h2></div>
+<div class="shead" style="margin-bottom:28px"><p class="k">Connect</p><h2 class="serif latin" style="font-family:'Cormorant Garamond',serif;font-weight:300;letter-spacing:.08em;font-size:clamp(32px,6vw,86px)"><span class="metal nm">AMAL AFZAL</span> <span class="metal nm">BAKHSH</span></h2></div>
 <div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center">
 <a class="clink" href="mailto:amalbakhsh64@gmail.com"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span class="latin">amalbakhsh64@gmail.com</span></a>
 <a class="clink" href="https://wa.me/966533187388"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7Z"/></svg><span>واتساب</span><span class="latin" style="color:var(--silver)">0533187388</span></a>
@@ -898,7 +898,7 @@ function closeVM(){ vmVid.pause(); vmVid.removeAttribute('src'); vmVid.load(); v
 $('#vmClose').addEventListener('click', closeVM);
 vm.addEventListener('click', e => { if (e.target === vm) closeVM(); });
 $$('.vtile[data-v]').forEach(b => b.addEventListener('click', () => openVM(b.dataset.v, b)));
-$$('.vtile.wide,.vtile.tall').forEach(el => new IntersectionObserver(es => es.forEach(en => { const v = (el.tagName==='VIDEO'?el:el.querySelector('video')); en.isIntersecting && !reduce ? v.play().catch(()=>{}) : v.pause(); }), {threshold:.3}).observe(el));
+$$('.vtile.tall').forEach(el => new IntersectionObserver(es => es.forEach(en => { const v = (el.tagName==='VIDEO'?el:el.querySelector('video')); en.isIntersecting && !reduce ? v.play().catch(()=>{}) : v.pause(); }), {threshold:.3}).observe(el));
 new IntersectionObserver(es => es.forEach(en => $$('#aiRow video').forEach(v => en.isIntersecting && !reduce ? v.play().catch(()=>{}) : v.pause())), {threshold:.25}).observe($('#aiRow'));
 
 /* coach turntable: real 360° video; plays on its own (20 s per turn), drag scrubs it */
@@ -1009,6 +1009,16 @@ $$('.sld').forEach(g => {
   items.forEach((b,i) => b.addEventListener('click', () => openLB(list, i, b)));
 });
 
+
+
+/* Nusuk video: plays with sound while in view, stops when scrolled away */
+(() => { const t = $('#nusukTile'); if (!t) return; const v = t.querySelector('video'), b = $('#nusukSnd'); let inView = false;
+  const go = () => { v.muted = false; v.play().then(() => { b.hidden = true; }).catch(() => { v.muted = true; v.play().catch(()=>{}); b.hidden = false; }); };
+  new IntersectionObserver(es => es.forEach(en => { inView = en.isIntersecting; if (inView) go(); else { v.pause(); } }), {threshold:.55}).observe(t);
+  t.addEventListener('click', () => { if (v.muted) { v.muted = false; v.play(); b.hidden = true; } else { v.muted = true; b.hidden = false; } });
+  const unlock = () => { if (inView && v.muted && !b.hidden) { v.muted = false; v.play().then(() => b.hidden = true).catch(()=>{}); } };
+  ['pointerdown','keydown','touchstart'].forEach(e => addEventListener(e, unlock, {passive:true}));
+})();
 
 /* KOUN works (small) */
 const works = [0,1,2].map(i => ({t:'', s:'', src:['../media/koun/k9.jpg','../media/koun/k2.jpg','../media/koun/k3.jpg'][i]}));
