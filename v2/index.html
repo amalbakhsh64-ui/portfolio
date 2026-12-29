@@ -444,6 +444,11 @@ a.browser.site .open{position:absolute;bottom:12px;left:12px;padding:8px 14px;bo
 .reslab{margin:0 0 8px;text-align:center;font:500 12px/1 'Manrope',sans-serif;letter-spacing:.3em;color:var(--lilac)}
 .snd{position:absolute;bottom:12px;left:12px;z-index:3;padding:7px 14px;border-radius:999px;background:rgba(7,8,42,.75);border:1px solid rgba(205,189,255,.4);font-size:13px;color:#fff}
 #nusukTile .pl,#pkgTile .pl{display:none}
+
+.scene{will-change:transform}
+html,body{overflow-x:clip}
+.sec,.hero,.connect{overflow-x:clip}
+@media(max-width:760px){.auc.locked .view{filter:blur(3px) brightness(.6)}.auc{height:88vh;min-height:520px}}
 </style>
 </head>
 <body>
@@ -986,9 +991,16 @@ function setView(){ auc.style.setProperty('--yaw', yaw.toFixed(2) + 'deg'); auc.
 function locked(){ return auc.classList.contains('locked'); }
 $('#enterGal').addEventListener('click', () => { buildRoom(); auc.classList.remove('locked'); lastInteract = performance.now(); auc.scrollIntoView({behavior:'smooth', block:'start'}); $('#exitGal').focus(); });
 $('#exitGal').addEventListener('click', () => { auc.classList.add('locked'); $('#enterGal').focus(); });
-auc.addEventListener('pointerdown', e => { if (locked() || e.target.closest('.a-ui')) return; dragging = true; moved = 0; lx = e.clientX; ly = e.clientY; lastInteract = performance.now(); auc.classList.add('drag'); });
+auc.addEventListener('pointerdown', e => { if (e.pointerType === 'touch' || locked() || e.target.closest('.a-ui')) return; dragging = true; moved = 0; lx = e.clientX; ly = e.clientY; lastInteract = performance.now(); auc.classList.add('drag'); });
 addEventListener('pointermove', e => { if (!dragging) return; const dx = e.clientX - lx, dy = e.clientY - ly; moved += Math.abs(dx) + Math.abs(dy); lx = e.clientX; ly = e.clientY; yaw -= dx*.22; if (e.pointerType === 'mouse') pitch = Math.max(-20, Math.min(20, pitch + dy*.15)); turnTo = null; lastInteract = performance.now(); });
 ['pointerup','pointercancel'].forEach(ev => addEventListener(ev, () => { dragging = false; auc.classList.remove('drag'); }));
+/* touch: horizontal swipe turns the room, vertical swipe keeps scrolling the page */
+let tx = 0, ty = 0, tsx = 0, tsy = 0, tdir = null;
+auc.addEventListener('touchstart', e => { if (locked() || e.target.closest('.a-ui') || e.touches.length > 1) { tdir = 'x'; return; } const t = e.touches[0]; tx = tsx = t.clientX; ty = tsy = t.clientY; tdir = null; moved = 0; lastInteract = performance.now(); turnTo = null; }, {passive:true});
+auc.addEventListener('touchmove', e => { if (tdir === 'x' || tdir === 'v' || locked()) return; const t = e.touches[0];
+  if (tdir === null){ const ax = Math.abs(t.clientX - tsx), ay = Math.abs(t.clientY - tsy); if (ax + ay < 6) return; tdir = ax > ay ? 'h' : 'v'; if (tdir === 'v') return; }
+  e.preventDefault(); const dx = t.clientX - tx; tx = t.clientX; ty = t.clientY; moved += Math.abs(dx); yaw -= dx*.32; dragging = true; lastInteract = performance.now(); }, {passive:false});
+['touchend','touchcancel'].forEach(ev => auc.addEventListener(ev, () => { if (tdir === 'h') { dragging = false; lastInteract = performance.now(); } tdir = null; }, {passive:true}));
 $('#turnL').addEventListener('click', () => { turnTo = yaw - 90; lastInteract = performance.now(); });
 $('#turnR').addEventListener('click', () => { turnTo = yaw + 90; lastInteract = performance.now(); });
 function stepAuction(){
